@@ -1,0 +1,43 @@
+# ----------------------------------------
+# 规则集名称: UK Finance & Lifestyle
+# 包含应用: Zilch, Tide, Trading 212, Zero, Xero
+# 更新时间: 2026-02-10
+# ----------------------------------------
+
+# > Zilch (Buy Now Pay Later)
+# 注意：官网主域名是 payzilch.com
+DOMAIN-SUFFIX,payzilch.com
+DOMAIN-SUFFIX,zilch.com
+DOMAIN-SUFFIX,zilch.co.uk
+DOMAIN-KEYWORD,zilch
+
+# > Tide (Business Banking)
+DOMAIN-SUFFIX,tide.co
+DOMAIN-SUFFIX,tide.co.uk
+DOMAIN-SUFFIX,tideplatform.com
+# 防止误杀，不建议使用 tide 关键词，容易匹配到无关域名
+
+# > Trading 212 (Stock Broker)
+DOMAIN-SUFFIX,trading212.com
+DOMAIN-SUFFIX,trading212.co.uk
+DOMAIN-SUFFIX,trading212.org
+# Trading 212 的旧母公司或相关服务
+DOMAIN-SUFFIX,avus-capital.com
+DOMAIN-SUFFIX,avus-capital.co.uk
+
+# > Zero (处理歧义)
+# 情况1: 如果是指 Zero Financial (以及 Zero Hash Crypto)
+DOMAIN-SUFFIX,zerofinancial.com
+DOMAIN-SUFFIX,zerohash.com
+# 情况2: 如果是指 Zero Fasting (断食应用)
+DOMAIN-SUFFIX,zero.app
+DOMAIN-SUFFIX,zerolongevity.com
+
+# > 补充: Xero (Accounting)
+# 很多人用 Tide 会搭配 Xero 会计软件，如果你是指 Xero 而不是 Zero，请保留以下规则
+DOMAIN-SUFFIX,xero.com
+DOMAIN-SUFFIX,xeroconnect.com
+DOMAIN-SUFFIX,xero.co.uk
+
+# > 其它可能的关联服务 (AWS/Auth等，通常不建议全放，但若APP打不开可尝试抓包添加)
+# 绝大多数金融App使用 AWS 或 Azure 接口，建议由 Final 规则处理，不在此列出以免影响其他服务。

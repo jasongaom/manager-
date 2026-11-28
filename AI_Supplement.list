@@ -1,0 +1,12 @@
+# NAME: AI_Supplement
+# DESC: Blackmatrix7 OpenAI/Gemini/Claude/Anthropic 列表未覆盖的 AI 域名补充
+# POLICY: 🤖 AI Platforms
+# NOTE: claude.com 已确认存在(Anthropic 官方文档域名)；其余条目来自我的知识，[待验证]。
+#       BM7 更新后若已覆盖，可删除对应行；此文件应保持很小。
+DOMAIN-SUFFIX,claude.com
+DOMAIN-SUFFIX,claudeusercontent.com
+# [待验证] claudeusercontent.com (Claude 用户内容/Artifacts)
+DOMAIN-SUFFIX,aistudio.google.com
+# [待验证] Google AI Studio；BM7 Gemini.list 只含旧的 makersuite.google.com
+DOMAIN-SUFFIX,sora.com
+# [待验证] OpenAI Sora

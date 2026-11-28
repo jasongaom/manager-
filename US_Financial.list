@@ -1,0 +1,134 @@
+# NAME: US_Financial
+# DESC: 美国银行 / 信用卡 / 券商 / 支付 / 加密货币 —— 官网、APP、API、登录认证、静态资源、风控域名
+# POLICY: 💳 US Financial (-> 🇺🇸 美国节点)
+# NOTE: 域名整理自公开信息与常见 APP 使用情况，未经抓包逐条验证。
+#       标注 [待验证] 的条目把握较低，建议用 Surge 的 请求查看器(Recent Requests) 对照实际使用调整。
+# NOTE: DOMAIN-SUFFIX 同时匹配主域名及全部子域名(api. / login. / secure. / cdn. 等)，无需再逐个列出子域。
+# NOTE: PayPal / Venmo / Braintree 直接引用 Blackmatrix7 的 PayPal.list，不在此重复。
+# NOTE: wise.com 是全球域名，只能分到一个策略组；此处放在 US。若想让 Wise 走英国，把它挪到 UK_Financial.list 即可。
+# MAINTAIN: 新增银行时复制一个 "# ===== 银行名 =====" 区块，规则只用 DOMAIN / DOMAIN-SUFFIX。
+
+# ===== SoFi =====
+DOMAIN-SUFFIX,sofi.com
+
+# ===== American Express (Amex) =====
+DOMAIN-SUFFIX,americanexpress.com
+DOMAIN-SUFFIX,aexp.com
+DOMAIN-SUFFIX,aexp-static.com
+DOMAIN-SUFFIX,amex.com
+
+# ===== Chase / JPMorgan =====
+DOMAIN-SUFFIX,chase.com
+DOMAIN-SUFFIX,chasecdn.com
+DOMAIN-SUFFIX,jpmorgan.com
+DOMAIN-SUFFIX,jpmorganchase.com
+DOMAIN-SUFFIX,jpmchase.com
+
+# ===== Capital One =====
+DOMAIN-SUFFIX,capitalone.com
+
+# ===== OnePay =====
+DOMAIN-SUFFIX,onepay.com
+
+# ===== Wells Fargo =====
+DOMAIN-SUFFIX,wellsfargo.com
+DOMAIN-SUFFIX,wellsfargomedia.com
+DOMAIN-SUFFIX,wellsfargoadvisors.com
+DOMAIN-SUFFIX,wf.com
+
+# ===== Bank of America / Merrill =====
+DOMAIN-SUFFIX,bankofamerica.com
+DOMAIN-SUFFIX,bofa.com
+DOMAIN-SUFFIX,merrilledge.com
+DOMAIN-SUFFIX,ml.com
+DOMAIN-SUFFIX,bac-assets.com
+# [待验证] bac-assets.com 为 BofA 静态资源域名
+
+# ===== Citi =====
+DOMAIN-SUFFIX,citi.com
+DOMAIN-SUFFIX,citibank.com
+DOMAIN-SUFFIX,citigroup.com
+DOMAIN-SUFFIX,citibankonline.com
+DOMAIN-SUFFIX,citicards.com
+DOMAIN-SUFFIX,accountonline.com
+DOMAIN-SUFFIX,citidirect.com
+
+# ===== Discover =====
+DOMAIN-SUFFIX,discover.com
+DOMAIN-SUFFIX,discovercard.com
+DOMAIN-SUFFIX,discoverbank.com
+
+# ===== U.S. Bank =====
+DOMAIN-SUFFIX,usbank.com
+
+# ===== PNC =====
+DOMAIN-SUFFIX,pnc.com
+
+# ===== TD Bank US =====
+DOMAIN-SUFFIX,tdbank.com
+DOMAIN-SUFFIX,td.com
+# 注意 td.com 同时被 TD 加拿大部分页面引用，但 TD Canada 主站为 tdcanadatrust.com，未包含
+
+# ===== Truist =====
+DOMAIN-SUFFIX,truist.com
+
+# ===== Barclays US (信用卡) =====
+DOMAIN-SUFFIX,barclaysus.com
+DOMAIN-SUFFIX,barclaycardus.com
+
+# ===== Charles Schwab =====
+DOMAIN-SUFFIX,schwab.com
+DOMAIN-SUFFIX,charlesschwab.com
+
+# ===== Fidelity =====
+DOMAIN-SUFFIX,fidelity.com
+DOMAIN-SUFFIX,fmr.com
+
+# ===== Vanguard =====
+DOMAIN-SUFFIX,vanguard.com
+
+# ===== Morgan Stanley / E*TRADE =====
+DOMAIN-SUFFIX,morganstanley.com
+DOMAIN-SUFFIX,morganstanleyclientserv.com
+DOMAIN-SUFFIX,etrade.com
+
+# ===== Goldman Sachs / Marcus =====
+DOMAIN-SUFFIX,goldmansachs.com
+DOMAIN-SUFFIX,gs.com
+DOMAIN-SUFFIX,marcus.com
+
+# ===== Ally Bank =====
+DOMAIN-SUFFIX,ally.com
+DOMAIN-SUFFIX,allybank.com
+
+# ===== Synchrony =====
+DOMAIN-SUFFIX,synchrony.com
+DOMAIN-SUFFIX,synchronybank.com
+DOMAIN-SUFFIX,mysynchrony.com
+DOMAIN-SUFFIX,synchronyfinancial.com
+
+# ===== Zelle / Early Warning =====
+DOMAIN-SUFFIX,zellepay.com
+DOMAIN-SUFFIX,earlywarning.com
+
+# ===== Venmo：已由 BM7 PayPal.list 覆盖(含 venmo.com)，此处不重复 =====
+
+# ===== Wise =====
+DOMAIN-SUFFIX,wise.com
+DOMAIN-SUFFIX,transferwise.com
+
+# ===== Robinhood =====
+DOMAIN-SUFFIX,robinhood.com
+
+# ===== Coinbase =====
+DOMAIN-SUFFIX,coinbase.com
+
+# ===== 金融账户连接 (Plaid) =====
+DOMAIN-SUFFIX,plaid.com
+
+# ===== 风控 / 设备指纹 (银行登录时常见；与登录 IP 不一致会触发风控) =====
+# [待验证] 以下为银行常用第三方风控域名，但也被大量商户使用，影响面仅是改走美国节点
+DOMAIN-SUFFIX,online-metrix.net
+DOMAIN-SUFFIX,threatmetrix.com
+DOMAIN-SUFFIX,iovation.com
+DOMAIN-SUFFIX,iesnare.com

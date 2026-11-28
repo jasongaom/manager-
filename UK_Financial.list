@@ -1,0 +1,86 @@
+# NAME: UK_Financial
+# DESC: 英国银行 / 数字银行 / 支付 / 开放银行 —— 官网、APP、API、登录认证、身份验证
+# POLICY: 🏦 UK Financial (-> 🇬🇧 英国节点)
+# NOTE: 域名整理自公开信息，未经抓包逐条验证。标注 [待验证] 的条目把握较低。
+# NOTE: DOMAIN-SUFFIX 同时匹配主域名及全部子域名，无需逐个列出 api. / login. 等。
+# NOTE: 全球通用域名(hsbc.com / barclays.com / wise.com / paypal.com)不放这里，避免误伤其他国家业务：
+#       wise.com 在 US_Financial.list；PayPal 在 BM7 PayPal.list(走 US Financial)。
+# MAINTAIN: 新增银行时复制一个 "# ===== 银行名 =====" 区块，规则只用 DOMAIN / DOMAIN-SUFFIX。
+
+# ===== HSBC UK =====
+DOMAIN-SUFFIX,hsbc.co.uk
+DOMAIN-SUFFIX,hsbckinetic.co.uk
+# [待验证] hsbckinetic.co.uk 为 HSBC Kinetic 商业银行
+
+# ===== Barclays UK =====
+DOMAIN-SUFFIX,barclays.co.uk
+DOMAIN-SUFFIX,barclaycard.co.uk
+
+# ===== Lloyds Bank =====
+DOMAIN-SUFFIX,lloydsbank.com
+DOMAIN-SUFFIX,lloydsbank.co.uk
+DOMAIN-SUFFIX,lloydsbankinggroup.com
+
+# ===== Halifax =====
+DOMAIN-SUFFIX,halifax.co.uk
+DOMAIN-SUFFIX,halifax-online.co.uk
+
+# ===== Bank of Scotland =====
+DOMAIN-SUFFIX,bankofscotland.co.uk
+
+# ===== NatWest / Royal Bank of Scotland =====
+DOMAIN-SUFFIX,natwest.com
+DOMAIN-SUFFIX,natwestgroup.com
+DOMAIN-SUFFIX,rbs.co.uk
+DOMAIN-SUFFIX,rbs.com
+
+# ===== Santander UK =====
+DOMAIN-SUFFIX,santander.co.uk
+
+# ===== Nationwide =====
+DOMAIN-SUFFIX,nationwide.co.uk
+
+# ===== TSB =====
+DOMAIN-SUFFIX,tsb.co.uk
+
+# ===== Monzo =====
+DOMAIN-SUFFIX,monzo.com
+DOMAIN-SUFFIX,monzo.me
+
+# ===== Starling Bank =====
+DOMAIN-SUFFIX,starlingbank.com
+
+# ===== Revolut =====
+DOMAIN-SUFFIX,revolut.com
+DOMAIN-SUFFIX,revolut.me
+# [待验证] revolut.me 为收款链接域名
+
+# ===== Metro Bank =====
+DOMAIN-SUFFIX,metrobankonline.co.uk
+DOMAIN-SUFFIX,metrobank.plc.uk
+# [待验证] metrobank.plc.uk
+
+# ===== First Direct =====
+DOMAIN-SUFFIX,firstdirect.com
+
+# ===== Virgin Money =====
+DOMAIN-SUFFIX,virginmoney.com
+
+# ===== Chase UK =====
+DOMAIN-SUFFIX,chase.co.uk
+
+# ===== Kroo =====
+DOMAIN-SUFFIX,kroo.com
+
+# ===== Zopa =====
+DOMAIN-SUFFIX,zopa.com
+
+# ===== Atom bank =====
+DOMAIN-SUFFIX,atombank.co.uk
+
+# ===== 开放银行 / 直接扣款 / 身份认证 (英国银行 APP 常见第三方) =====
+# [待验证] 以下为英国金融 APP 常见的第三方服务
+DOMAIN-SUFFIX,truelayer.com
+DOMAIN-SUFFIX,gocardless.com
+DOMAIN-SUFFIX,onfido.com
+DOMAIN-SUFFIX,yoti.com

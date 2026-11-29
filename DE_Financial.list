@@ -1,0 +1,79 @@
+# NAME: DE_Financial
+# DESC: 德国银行 / 数字银行 / 券商 / 支付 / 身份认证 —— 官网、APP、API、登录认证
+# POLICY: 🏦 DE Financial (-> 🇩🇪 德国节点)
+# NOTE: 域名整理自公开信息，未经抓包逐条验证。标注 [待验证] 的条目把握较低。
+# NOTE: DOMAIN-SUFFIX 同时匹配主域名及全部子域名，无需逐个列出 api. / login. 等。
+# NOTE: 全球通用域名不放这里：revolut.com 在 UK_Financial.list，wise.com 在 US_Financial.list，PayPal 走 BM7 PayPal.list。
+# NOTE: 德国有大量本地 Sparkasse / Volksbank，它们多共用下面的总域名，个别地方银行若有独立域名请自行追加。
+# MAINTAIN: 新增银行时复制一个 "# ===== 银行名 =====" 区块，规则只用 DOMAIN / DOMAIN-SUFFIX。
+
+# ===== bunq =====
+DOMAIN-SUFFIX,bunq.com
+DOMAIN-SUFFIX,bunq.me
+# [待验证] bunq.me 为收款链接域名
+
+# ===== Deutsche Bank / Postbank =====
+DOMAIN-SUFFIX,deutsche-bank.de
+DOMAIN-SUFFIX,db.com
+DOMAIN-SUFFIX,postbank.de
+
+# ===== Commerzbank / comdirect =====
+DOMAIN-SUFFIX,commerzbank.de
+DOMAIN-SUFFIX,commerzbank.com
+DOMAIN-SUFFIX,comdirect.de
+
+# ===== Sparkasse (储蓄银行体系) =====
+DOMAIN-SUFFIX,sparkasse.de
+DOMAIN-SUFFIX,sparkassen-finanzgruppe.de
+DOMAIN-SUFFIX,star-finanz.de
+# [待验证] star-finanz.de 为 Sparkasse 系 APP / 网银软件供应商
+
+# ===== Volksbank / Raiffeisenbank (合作银行体系) =====
+DOMAIN-SUFFIX,vr.de
+DOMAIN-SUFFIX,atruvia.de
+DOMAIN-SUFFIX,dzbank.de
+# [待验证] atruvia.de 为 VR 体系 IT 服务商
+
+# ===== ING Germany =====
+DOMAIN-SUFFIX,ing.de
+DOMAIN-SUFFIX,ing-diba.de
+
+# ===== DKB =====
+DOMAIN-SUFFIX,dkb.de
+
+# ===== N26 =====
+DOMAIN-SUFFIX,n26.com
+
+# ===== Consorsbank =====
+DOMAIN-SUFFIX,consorsbank.de
+
+# ===== HypoVereinsbank (UniCredit) =====
+DOMAIN-SUFFIX,hypovereinsbank.de
+DOMAIN-SUFFIX,hvb.de
+
+# ===== Targobank =====
+DOMAIN-SUFFIX,targobank.de
+
+# ===== Santander Germany =====
+DOMAIN-SUFFIX,santander.de
+
+# ===== Trade Republic =====
+DOMAIN-SUFFIX,traderepublic.com
+
+# ===== Scalable Capital =====
+DOMAIN-SUFFIX,scalable.capital
+
+# ===== Vivid Money / C24 / Tomorrow =====
+DOMAIN-SUFFIX,vivid.money
+DOMAIN-SUFFIX,c24.de
+DOMAIN-SUFFIX,tomorrow.one
+
+# ===== Klarna =====
+DOMAIN-SUFFIX,klarna.com
+
+# ===== 身份认证 / 征信 (德国银行 APP 开户和登录常见) =====
+# [待验证] 以下为德国银行 / 券商 APP 常见的第三方服务
+DOMAIN-SUFFIX,postident.de
+DOMAIN-SUFFIX,schufa.de
+DOMAIN-SUFFIX,idnow.io
+DOMAIN-SUFFIX,webid-solutions.de
